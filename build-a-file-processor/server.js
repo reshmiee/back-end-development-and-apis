@@ -59,7 +59,7 @@
 ///////////////////////////////////////////////////////
 // os module
 
-const os = require('os');
+// const os = require('os');
 
 // console.log(os.platform());
 // console.log(os.arch());
@@ -67,4 +67,23 @@ const os = require('os');
 // console.log(os.totalmem());
 // console.log(os.freemem());
 // console.log(os.uptime());
-console.log(os.cpus().length);
+//console.log(os.cpus().length);
+
+///////////////////////////////////////////////////////
+// path module
+
+// const path = require("path");
+
+// const filePath = path.join(__dirname, "assets", "poem.txt");
+// console.log(filePath);
+
+// console.log(path.basename(filePath));
+// console.log(path.dirname(filePath));
+// console.log(path.extname(filePath));
+
+// console.log(path.join("assets","..","server.js"));
+// console.log(path.resolve("assets", "..", "server.js"));
+
+// const parts = path.parse("/home/user/assets/poem.txt");
+// console.log(parts);
+///////////////////////////////////////////////////////
