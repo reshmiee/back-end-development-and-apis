@@ -87,3 +87,14 @@
 // const parts = path.parse("/home/user/assets/poem.txt");
 // console.log(parts);
 ///////////////////////////////////////////////////////
+// process global object 
+
+// console.log(process.version);
+// console.log(process.platform);
+// console.log(process.env.NODE_ENV);
+
+// console.log(process.argv);
+
+// process.stdout.write("Hello from stdout\n");
+// process.stderr.write("Hello from stderr\n");
+///////////////////////////////////////////////////////
