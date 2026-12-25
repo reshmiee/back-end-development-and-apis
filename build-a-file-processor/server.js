@@ -46,7 +46,7 @@
 ///////////////////////////////////////////////////////
 // crypto module
 
-const crypto = require("crypto");
+// const crypto = require("crypto");
 
 // const hash = crypto.createHash("sha256").update("freeCodeCamp").digest("hex");
 // console.log(hash);
@@ -54,5 +54,17 @@ const crypto = require("crypto");
 // const random = crypto.randomBytes(16).toString("hex");
 // console.log(random);
 
-const id = crypto.randomUUID();
-console.log(id);
+// const id = crypto.randomUUID();
+// console.log(id);
+///////////////////////////////////////////////////////
+// os module
+
+const os = require('os');
+
+// console.log(os.platform());
+// console.log(os.arch());
+// console.log(os.hostname());
+// console.log(os.totalmem());
+// console.log(os.freemem());
+// console.log(os.uptime());
+console.log(os.cpus().length);
