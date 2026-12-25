@@ -1,1 +1,46 @@
-// Starter file — add your code here
+// fs module 
+
+// const fs = require('fs');
+//console.log(fs);
+
+// const data = fs.readFileSync("assets/poem.txt");
+// console.log(data);
+
+// const data = fs.readFileSync("assets/poem.txt", { encoding: "utf8"});
+// console.log(data);
+
+// const data = fs.readFile("assets/poem.txt", {encoding: "utf8"}, (err, data) => {
+//     console.log(data);
+// });
+
+// const fsPromises = require("fs/promises");
+// async function main(){
+//     const data = await fsPromises.readFile("assets/poem.txt", {encoding: "utf8"});
+//     console.log(data);
+// }
+// main();
+
+// this works but you dont need to write it though, why declare it with a variable if you're not going to print it through console.log
+// const data = fs.writeFileSync("assets/output.txt", "Hello, freeCodeCamp!");
+
+//fs.writeFileSync("assets/output.txt", "Hello, freeCodeCamp!");
+//fs.appendFileSync("assets/output.txt", "\nI have more to say I think I guesss");
+
+// const exists = fs.existsSync("assets/output.txt");
+// console.log(exists);
+
+// const entries = fs.readdirSync("assets");
+// console.log(entries);
+
+// const buf = Buffer.from("Hello, Node!");
+// console.log(buf);
+// console.log(buf.toString('hex'));
+// console.log(buf.toString('base64'));
+
+// const buf = Buffer.alloc(8, 0xff);
+// console.log(buf);
+
+// const decoded = Buffer.from("ZnJlZUNvZGVDYW1w","base64").toString("utf8");
+// console.log(decoded);
+
+///////////////////////////////////////////////////////
