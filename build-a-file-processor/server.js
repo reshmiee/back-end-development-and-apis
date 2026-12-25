@@ -44,3 +44,15 @@
 // console.log(decoded);
 
 ///////////////////////////////////////////////////////
+// crypto module
+
+const crypto = require("crypto");
+
+// const hash = crypto.createHash("sha256").update("freeCodeCamp").digest("hex");
+// console.log(hash);
+
+// const random = crypto.randomBytes(16).toString("hex");
+// console.log(random);
+
+const id = crypto.randomUUID();
+console.log(id);
