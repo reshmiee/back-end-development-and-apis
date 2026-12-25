@@ -98,3 +98,24 @@
 // process.stdout.write("Hello from stdout\n");
 // process.stderr.write("Hello from stderr\n");
 ///////////////////////////////////////////////////////
+// stream module
+
+// const fs = require("fs");
+
+// const readable = fs.createReadStream("assets/poem.txt",{encoding:"utf8"});
+// readable.on("data", (chunk) => {
+//     console.log(chunk);
+// });
+// readable.on("end", () => {
+//     console.log("Done reading");
+// });
+
+// const writable = fs.createWriteStream("assets/stream-output.txt");
+// writable.write("First chunk\n");
+// writable.write("Second chunk\n");
+// writable.end();
+
+// const readable = fs.createReadStream("assets/poem.txt");
+// const writable = fs.createWriteStream("assets/stream-output.txt");
+// readable.pipe(writable);
+///////////////////////////////////////////////////////
